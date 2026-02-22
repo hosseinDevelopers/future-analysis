@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0b0f12;
+  --foreground: #e6e7e9;
+  --card: #10161b;
+  --muted: #9aa4ad;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --font-sans: var(--font-fa);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-fa), system-ui, -apple-system, "Segoe UI", Roboto, "Noto Naskh Arabic UI", "Noto Sans Arabic", "Vazirmatn", "Tahoma", sans-serif;
+  direction: rtl;
+  line-height: 1.7;
+}
+
+.container {
+  margin-inline: auto;
+  padding-inline: 1rem;
+  max-width: 1200px;
+}
